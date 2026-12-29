@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "digital-keyboad") (type "KiCad") (uri "C:/Users/ebenr/OneDrive/Documents/College/digital-keyboard/digital-keyboard/lib/digital-keyboad.pretty") (options "") (descr ""))
+	(lib (name "Crystal_SMD_YXC_YSX530GA-2Pin_5.0x3.2mm") (type "KiCad") (uri "C:/Users/ebenr/OneDrive/Documents/College/digital-keyboard/digital-keyboard/lib/digital-keyboad.pretty/Crystal_SMD_YXC_YSX530GA-2Pin_5.0x3.2mm.pretty") (options "") (descr ""))
+	(lib (name "digital-keyboad") (type "KiCad") (uri "C:/Users/ebenr/OneDrive/Documents/College/digital-keyboard/digital-keyboard/lib/digital-keyboad.pretty") (options "") (descr ""))
+)
